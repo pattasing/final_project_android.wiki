@@ -21,18 +21,17 @@
     <img src="https://github.com/pattasing/final_project_android/blob/master/24651122_1182030048596943_1968793553_o.png" alt="5" height="500" width="250">
 </p>
 
-##APIs
+## APIs
 
-##Link VDO
+## Link VDO
 
-##Link APK
+## Link APK
 * https://drive.google.com/file/d/1gFoTYATQB1g4ILJUgT0LGSt4uspi7t-t/view?usp=sharing
 
-##Test
-###Monkey Test
-* https://www.youtube.com/watch?v=OcnjoHn_bMQ&feature=youtu.be
+## Test
 
-##Play Store
+## Play Store
 
-##Monkey
+## Monkey
 * adb shell monkey -p kmitl.playstory.pattasing.playstory -s 01418546 10000
+* https://www.youtube.com/watch?v=OcnjoHn_bMQ&feature=youtu.be
