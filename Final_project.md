@@ -22,6 +22,11 @@
 </p>
 
 ## APIs
+### Log in Facebook
+* https://developers.facebook.com/docs/facebook-login/android
+
+### Google Places API
+* https://developers.google.com/places/android-api/placepicker
 
 ## Link VDO
 
