@@ -20,3 +20,16 @@
     <img src="https://github.com/pattasing/final_project_android/blob/master/24819142_1182030128596935_1387181363_o.png" alt="4" height="500" width="250">
     <img src="https://github.com/pattasing/final_project_android/blob/master/24651122_1182030048596943_1968793553_o.png" alt="5" height="500" width="250">
 </p>
+
+##APIs
+
+##Link VDO
+
+##Link APK
+
+##Test
+
+##Play Store
+
+##Monkey
+* adb shell monkey -p kmitl.playstory.pattasing.playstory -s 01418546 10000
