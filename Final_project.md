@@ -3,9 +3,10 @@
 * Log in ผ่าน Facebook
 * เลือกวันที่จะบันทึก
 * เลือกตัวละครแทนตนเองได้ในแต่ละวัน
-* บันทึกแต่ละช่วงเวลาของวันได้ว่าไปทำอะไรมาอย่างไร + เลือก icon ต่างๆเพื่อแทนสถานการณ์นั้น
+* บันทึกแต่ละช่วงเวลาของวันได้ว่าไปทำอะไรมาอย่างไร
+* เลือก icon ต่างๆเพื่อแทนสถานการณ์นั้น
 * ระบุโลเคชั่น
-* กดเล่นเพื่อแสดงการเดินทางในวันนั้นๆ เหมือนเป็น Story ในหนึ่งวัน
+* ดู Diary ที่บันทึกไปแล้ว และกดที่ Icon เพื่อดูข้อมูลที่บันทีกและ ตัวละครของเราจะเดินไปที่ Icon นั้น
 
 ## Wireframe
 ![wireframe](https://github.com/pattasing/final_project_android/blob/master/flowplaystory.PNG)
@@ -14,9 +15,8 @@
 
 <p align="center">
     <img src="https://github.com/pattasing/final_project_android/blob/master/24726042_1182030211930260_1230281830_o.png" alt="1" height="500" width="250">
-    <img src="https://github.com/pattasing/final_project_android/blob/master/24651122_1182030048596943_1968793553_o.png" alt="1" height="500" width="250">
-    <img src="https://github.com/pattasing/final_project_android/blob/master/24740143_1182030055263609_1835472547_o.png" alt="1" height="500" width="250">
-    <img src="https://github.com/pattasing/final_project_android/blob/master/24819142_1182030128596935_1387181363_o.png" alt="1" height="500" width="250">
-    <img src="https://github.com/pattasing/final_project_android/blob/master/24818946_1182030198596928_1703730658_o.png" alt="1" height="500" width="250">
-    
+    <img src="https://github.com/pattasing/final_project_android/blob/master/24818946_1182030198596928_1703730658_o.png" alt="2" height="500" width="250">
+    <img src="https://github.com/pattasing/final_project_android/blob/master/24740143_1182030055263609_1835472547_o.png" alt="3" height="500" width="250">
+    <img src="https://github.com/pattasing/final_project_android/blob/master/24819142_1182030128596935_1387181363_o.png" alt="4" height="500" width="250">
+    <img src="https://github.com/pattasing/final_project_android/blob/master/24651122_1182030048596943_1968793553_o.png" alt="5" height="500" width="250">
 </p>
