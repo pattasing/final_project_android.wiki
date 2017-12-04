@@ -23,6 +23,26 @@
 
 ## APIs
 ### Log in Facebook
+
+
+    loginButton.registerCallback(callbackManager, new FacebookCallback<LoginResult>() {
+            
+            @Override
+            public void onSuccess(LoginResult loginResult) {
+                handleFacebookAccessToken(loginResult.getAccessToken());
+            }
+
+            @Override
+            public void onCancel() {
+                Toast.makeText(getApplicationContext(), "Cancel", Toast.LENGTH_SHORT).show();
+            }
+
+            @Override
+            public void onError(FacebookException error) {
+                Toast.makeText(getApplicationContext(), "Error", Toast.LENGTH_SHORT).show();
+            }
+        });
+
 * https://developers.facebook.com/docs/facebook-login/android
 
 ### Google Places API
