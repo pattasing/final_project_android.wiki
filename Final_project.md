@@ -46,7 +46,9 @@
 * https://developers.facebook.com/docs/facebook-login/android
 
 ### Google Places API
-public void buttonPickMap(View view) {
+
+
+        public void buttonPickMap(View view) {
         PlacePicker.IntentBuilder builder = new PlacePicker.IntentBuilder();
         try {
             Intent intent = builder.build(AddItemDate.this);
@@ -55,11 +57,9 @@ public void buttonPickMap(View view) {
             e.printStackTrace();
         } catch (GooglePlayServicesNotAvailableException e) {
             e.printStackTrace();
-        }
-    }
-
-@Override
-    protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        }}
+        @Override
+        protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
         if (requestCode == PLACE_PICKER_REQUEST){
             if (resultCode == RESULT_OK){
@@ -67,9 +67,7 @@ public void buttonPickMap(View view) {
                 textPickLocation.setText(place.getName());
                 itemTime.setLocation(String.valueOf(place.getName()));
             }
-        }
-    }
-
+        }}
 
 * https://developers.google.com/places/android-api/placepicker
 
