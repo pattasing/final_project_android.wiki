@@ -48,7 +48,8 @@
 ### Google Places API
 * https://developers.google.com/places/android-api/placepicker
 
-## Link VDO
+## Link VDO Present&Review
+* https://www.youtube.com/watch?v=k0zU9v5ngEI&t=1s
 
 ## Link APK
 * https://drive.google.com/file/d/1gFoTYATQB1g4ILJUgT0LGSt4uspi7t-t/view?usp=sharing
