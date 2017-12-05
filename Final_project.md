@@ -75,7 +75,7 @@
 * https://www.youtube.com/watch?v=k0zU9v5ngEI&t=1s
 
 ## Link APK
-* https://drive.google.com/file/d/1gFoTYATQB1g4ILJUgT0LGSt4uspi7t-t/view?usp=sharing
+* https://drive.google.com/open?id=130vfLf_sMWTHLMJM6G6wvwGZoKcES3wk
 
 ## Test
 
