@@ -80,7 +80,7 @@
 ## Test
 
 ## Play Store
-*https://play.google.com/store/apps/details?id=kmitl.playstory.pattasing.playstory
+* https://play.google.com/store/apps/details?id=kmitl.playstory.pattasing.playstory
 
 ## Monkey
 * adb shell monkey -p kmitl.playstory.pattasing.playstory -s 01418546 10000
