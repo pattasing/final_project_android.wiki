@@ -78,6 +78,13 @@
 * https://drive.google.com/open?id=130vfLf_sMWTHLMJM6G6wvwGZoKcES3wk
 
 ## Test
+### FullCoverageTest
+<img src="https://github.com/pattasing/final_project_android/blob/master/fullCoverageTest.png" alt="5" height="240" width="1142">
+
+### TestSuite 
+* เนื่องจากการกรอกวันที่ เวลา และการเลือก Icon เป็นการกดเลือกจาก picker จึงทดสอบแค่กรอกกับไม่กรอก
+
+<img src="https://github.com/pattasing/final_project_android/blob/master/ValidateTest.png" alt="5" height="530" width="919">
 
 ## Play Store
 * https://play.google.com/store/apps/details?id=kmitl.playstory.pattasing.playstory
