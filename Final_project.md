@@ -72,10 +72,10 @@
 * https://developers.google.com/places/android-api/placepicker
 
 ## Link VDO Present&Review
-* https://www.youtube.com/watch?v=k0zU9v5ngEI&t=1s
+* [Link VDO](https://www.youtube.com/watch?v=k0zU9v5ngEI&t=1s)
 
 ## Link APK
-* https://drive.google.com/open?id=130vfLf_sMWTHLMJM6G6wvwGZoKcES3wk
+* [Link APK](https://drive.google.com/file/d/130vfLf_sMWTHLMJM6G6wvwGZoKcES3wk/view?usp=sharing)
 
 ## Test
 ### FullCoverageTest
@@ -87,8 +87,8 @@
 <img src="https://github.com/pattasing/final_project_android/blob/master/ValidateTest.png" alt="5" height="530" width="919">
 
 ## Play Store
-* https://play.google.com/store/apps/details?id=kmitl.playstory.pattasing.playstory
+* [Play Store](https://play.google.com/store/apps/details?id=kmitl.playstory.pattasing.playstory)
 
 ## Monkey
 * adb shell monkey -p kmitl.playstory.pattasing.playstory -s 01418546 10000
-* https://www.youtube.com/watch?v=OcnjoHn_bMQ&feature=youtu.be
+* [Monkey Test](https://www.youtube.com/watch?v=OcnjoHn_bMQ&feature=youtu.be)
